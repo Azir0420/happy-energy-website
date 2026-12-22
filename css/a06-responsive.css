@@ -1,0 +1,225 @@
+/*
+ * 喜哉い能量｜A06 RWD 響應式補強
+ * 僅補強平板與手機尺寸，不覆蓋桌面版主要視覺。
+ */
+
+/* 防止長字串、圖片或表格造成整頁水平溢出 */
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img,
+svg,
+video,
+iframe {
+    max-width: 100%;
+}
+
+/* 平板與以下尺寸 */
+@media (max-width: 991.98px) {
+    .container {
+        --bs-gutter-x: 1.5rem;
+    }
+
+    .hero-section,
+    .about-section,
+    .philosophy-section,
+    .product-section,
+    .battery-section,
+    .comparison-section,
+    .knowledge-section,
+    .battery-knowledge-section,
+    .maintenance-section,
+    .troubleshooting-section,
+    .quality-section,
+    .warranty-section,
+    .dealer-section,
+    .faq-section,
+    .contact-section {
+        scroll-margin-top: 84px;
+    }
+
+    .troubleshooting-image img,
+    .quality-image img {
+        max-width: 100%;
+    }
+
+    .dealer-map iframe {
+        width: 100%;
+    }
+}
+
+/* 手機 */
+@media (max-width: 767.98px) {
+    .navbar-volterra .navbar-brand {
+        min-width: 0;
+        max-width: calc(100% - 64px);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: clamp(14px, 3.8vw, 17px);
+        white-space: nowrap;
+    }
+
+    .navbar-volterra .navbar-brand img {
+        width: clamp(34px, 9vw, 42px);
+        height: auto;
+        flex: 0 0 auto;
+    }
+
+    .navbar-volterra .navbar-toggler {
+        flex: 0 0 auto;
+    }
+
+    .navbar-volterra .navbar-collapse {
+        max-height: calc(100dvh - 76px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .hero-content h1,
+    .hero-content h2,
+    .philosophy-heading h2,
+    .product-heading h2,
+    .battery-heading h2,
+    .comparison-heading h2,
+    .knowledge-heading h2,
+    .battery-knowledge-heading h2,
+    .maintenance-heading h2,
+    .troubleshooting-content h2,
+    .quality-content h2,
+    .warranty-heading h2,
+    .dealer-heading h2,
+    .faq-heading h2,
+    .contact-heading h2 {
+        overflow-wrap: anywhere;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 11vw, 58px);
+        line-height: 1.08;
+    }
+
+    .hero-carousel img {
+        width: 100%;
+        height: clamp(230px, 68vw, 340px);
+        object-fit: cover;
+    }
+
+    .product-image,
+    .battery-image,
+    .knowledge-image,
+    .knowledge-photo {
+        max-width: 100%;
+    }
+
+    .product-image img,
+    .battery-image img,
+    .knowledge-image img,
+    .knowledge-photo img {
+        max-width: 100%;
+    }
+
+    .comparison-table-area {
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .comparison-table-area .table-responsive {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .comparison-table {
+        min-width: 600px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-form-card input,
+    .contact-form-card select,
+    .contact-form-card textarea {
+        font-size: 16px;
+    }
+
+    .contact-form-card {
+        max-width: 100%;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+    .footer-bottom {
+        gap: 12px;
+    }
+}
+
+/* 小尺寸手機 */
+@media (max-width: 480px) {
+    .container {
+        --bs-gutter-x: 1.25rem;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .hero-buttons .btn-volterra {
+        max-width: 100%;
+    }
+
+    .trouble-item,
+    .quality-item {
+        align-items: flex-start;
+    }
+
+    .trouble-number,
+    .quality-number {
+        flex: 0 0 auto;
+    }
+
+    .comparison-table-area {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .contact-form-card {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+/* 減少動態效果：與 A05 的 WOW 初始化設定一致 */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* S10 電池知識：圖片完整顯示，不裁切原圖 */
+#s10 .knowledge-photo {
+    overflow: hidden;
+}
+
+#s10 .knowledge-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+}

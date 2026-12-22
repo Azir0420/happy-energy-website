@@ -1,0 +1,601 @@
+
+
+/* =========================
+03 導覽列
+========================= */
+
+    .navbar-volterra {
+        background-color: var(--v-dark);
+    }
+
+    .navbar-volterra .navbar-brand {
+        color: white;
+        font-weight: 900;
+    }
+
+    .navbar-volterra .nav-link {
+        color: white;
+        transition: var(--v-transition);
+    }
+
+    .navbar-volterra .nav-link:hover,
+    .navbar-volterra .nav-link:focus-visible {
+        color: var(--v-lime);
+    }
+
+    .navbar-brand img {
+        width: 50px;
+        height: 50px;
+        object-fit: contain;
+        vertical-align: middle;
+    }
+
+/* 喜哉い能量品牌改造：黑金視覺與原始 Logo 保護 */
+    :root {
+        --v-dark: #151515;
+        --v-green: #C9A227;
+        --v-lime: #E6C65A;
+        --v-white: #F7F6F1;
+        --v-gray: #252525;
+    }
+
+    body {
+        background: #F7F6F1;
+    }
+
+    .navbar-volterra {
+        background: #151515;
+    }
+
+    .navbar-volterra .nav-link:hover,
+    .navbar-volterra .nav-link:focus-visible {
+        color: #E6C65A;
+    }
+
+    .navbar-brand img {
+        width: 54px;
+        height: 54px;
+        object-fit: contain;
+    }
+.hero-section {
+        background: #151515;
+        color: #F7F6F1;
+    }
+
+    .hero-section h1 span,
+    .hero-section h1 {
+        color: #F7F6F1;
+    }
+
+    .hero-section h1 span {
+        color: #D7B84B;
+    }
+
+    .hero-tag,
+    .hero-caption,
+    .hero-bottom-text {
+        color: #D7B84B;
+    }
+
+    .hero-tag-dot {
+        background: #D7B84B;
+    }
+
+    .brand-hero-visual {
+        min-height: 430px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle, #333 0%, #171717 68%);
+        border: 1px solid rgba(215, 184, 75, .25);
+        border-radius: 22px;
+        padding: 48px;
+    }
+
+    .brand-hero-visual img {
+        width: min(72%, 390px);
+        height: auto;
+        object-fit: contain;
+    }
+
+    .brand-hero-visual p {
+        margin: 24px 0 0;
+        color: #D7B84B;
+        letter-spacing: .18em;
+    }
+
+    .about-section {
+        padding: var(--v-section-padding) 0;
+        background: #F7F6F1;
+    }
+
+    .about-image {
+        min-height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fff;
+        border-radius: 18px;
+        padding: 42px;
+    }
+
+    .about-image img {
+        width: min(75%, 320px);
+        height: auto;
+        object-fit: contain;
+    }
+
+    .about-section h2 span {
+        color: #B18A18;
+    }
+
+    .product-section {
+        background: #F7F6F1;
+        padding: var(--v-section-padding) 0;
+    }
+
+    .cc-category-card {
+        display: block;
+        height: 100%;
+        color: #222;
+        text-decoration: none;
+        background: #fff;
+        border: 1px solid #e6e1d5;
+        border-radius: 18px;
+        padding: 18px;
+        transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .cc-category-card:hover {
+        color: #151515;
+        transform: translateY(-5px);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, .10);
+    }
+
+    .cc-category-card img {
+        width: 100%;
+        height: 190px;
+        object-fit: contain;
+        background: #fafafa;
+        border-radius: 12px;
+    }
+
+    .cc-category-card h3 {
+        margin: 10px 0;
+        font-weight: 800;
+    }
+
+    .cc-category-label,
+    .cc-category-cta {
+        display: block;
+        color: #9A7817;
+        font-size: .78rem;
+        letter-spacing: .12em;
+        margin-top: 14px;
+    }
+
+    .product-subheading {
+        padding-top: 76px;
+    }
+
+    .product-card {
+        height: 100%;
+        overflow: hidden;
+        background: #fff;
+        border: 1px solid #e8e3d8;
+        border-radius: 18px;
+    }
+
+    .product-image {
+        background: #fafafa;
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 245px;
+        object-fit: contain;
+        padding: 18px;
+    }
+
+    .product-info {
+        padding: 24px;
+    }
+
+    .product-info h3 {
+        color: #171717;
+        font-weight: 800;
+    }
+
+    .product-type {
+        background: #151515;
+        color: #E6C65A;
+    }
+
+    .product-specs strong {
+        color: #9A7817;
+    }
+
+    .product-footer {
+        border-top: 1px solid #d9d2c3;
+        color: #8a6b16;
+    }
+
+    @media (max-width:768px) {
+        .brand-hero-visual {
+            min-height: 280px;
+            padding: 28px;
+            margin-top: 28px;
+        }
+
+        .brand-hero-visual img {
+            width: 78%;
+        }
+
+        .cc-category-card img {
+            height: 155px;
+        }
+
+        .product-image img {
+            height: 210px;
+        }
+    }
+
+
+    #s04 .product-series-heading {
+        margin-top: 34px;
+        margin-bottom: 22px;
+    }
+
+    #s04 .product-series-heading h3 {
+        margin: 0 0 8px;
+        font-size: clamp(1.35rem, 2vw, 1.8rem);
+        font-weight: 700;
+    }
+
+    #s04 .product-series-heading p {
+        margin-bottom: 0;
+    }
+
+
+    /* ==============================
+   產品卡片標籤位置調整
+============================== */
+
+    /* 產品圖片作為定位基準 */
+    .product-image {
+        position: relative;
+    }
+
+    /* 電推款 / Lithiumwerks 標籤：圖片右下角 */
+    .product-type {
+        position: absolute;
+        top: auto;
+        right: 12px;
+        bottom: 12px;
+        left: auto;
+        z-index: 2;
+    }
+
+    /* 產品編號：產品資訊右下角 */
+    .product-info {
+        position: relative;
+        padding-bottom: 35px;
+    }
+
+    .product-number {
+        position: absolute;
+        right: 20px;
+        bottom: 12px;
+        left: auto;
+    }
+
+
+    /* ========================================
+   Section 15 - 喜哉い能量線上購物
+   Black & Gold Theme
+======================================== */
+
+    /* 區塊背景 */
+    #s15.dealer-section {
+        padding: 100px 0;
+        background:
+            radial-gradient(circle at 85% 20%,
+                rgba(168, 135, 36, 0.07),
+                transparent 30%),
+            #F7F5EF;
+        color: #171717;
+    }
+
+    /* 標題 */
+    #s15 .dealer-heading {
+        margin-bottom: 45px;
+        text-align: center;
+    }
+
+    #s15 .dealer-heading span {
+        color: #A88724;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    #s15 .dealer-heading h2 {
+        margin: 15px 0;
+        color: #171717;
+        font-size: clamp(32px, 5vw, 55px);
+        font-weight: 900;
+    }
+
+    #s15 .dealer-heading h2 strong {
+        color: #A88724;
+    }
+
+    #s15 .dealer-heading p {
+        color: #777;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* 線上購物主視覺 */
+    #s15 .dealer-shop-visual {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 55px;
+        overflow: hidden;
+
+        background:
+            radial-gradient(circle at 85% 15%,
+                rgba(216, 185, 79, 0.18),
+                transparent 35%),
+            linear-gradient(135deg,
+                #252525,
+                #111111 65%,
+                #302716);
+
+        border: 1px solid rgba(216, 185, 79, 0.25);
+        border-radius: 18px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    /* 內容 */
+    #s15 .shop-content {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 650px;
+    }
+
+    /* 上方標籤 */
+    #s15 .shop-tag {
+        display: inline-block;
+        padding: 9px 15px;
+        color: #D8B94F;
+        border: 1px solid rgba(216, 185, 79, 0.5);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    /* 品牌名稱 */
+    #s15 .shop-logo-text {
+        margin-top: 35px;
+    }
+
+    #s15 .shop-logo-text h2 {
+        margin-bottom: 8px;
+        color: #F7F5EF;
+        font-size: 34px;
+        font-weight: 800;
+        letter-spacing: 4px;
+    }
+
+    #s15 .shop-logo-text p {
+        margin: 0;
+        color: #D8B94F;
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    /* 購物圖示 */
+    #s15 .shop-icon {
+        margin: 30px 0;
+        color: #D8B94F;
+        font-size: 42px;
+    }
+
+    /* 主標題 */
+    #s15 .shop-content h3 {
+        margin-bottom: 18px;
+        color: #F7F5EF;
+        font-size: clamp(28px, 3vw, 42px);
+        font-weight: 800;
+        line-height: 1.5;
+    }
+
+    /* 說明文字 */
+    #s15 .shop-content>p {
+        max-width: 500px;
+        margin-bottom: 28px;
+        color: rgba(247, 245, 239, 0.75);
+        font-size: 15px;
+        line-height: 2;
+    }
+
+    /* 產品系列 */
+    #s15 .shop-products {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 25px 0;
+    }
+
+    #s15 .shop-products>div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 16px;
+        border: 1px solid rgba(216, 185, 79, 0.3);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.04);
+        color: #F7F5EF;
+        font-size: 13px;
+    }
+
+    #s15 .shop-products i {
+        color: #D8B94F;
+        font-size: 16px;
+    }
+
+    /* 購買提醒 */
+    #s15 .shop-reminder {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin: 25px 0;
+        padding: 16px;
+        border-left: 3px solid #A88724;
+        background: rgba(168, 135, 36, 0.12);
+    }
+
+    #s15 .shop-reminder>i {
+        flex-shrink: 0;
+        margin-top: 3px;
+        color: #D8B94F;
+    }
+
+    #s15 .shop-reminder p {
+        margin: 0;
+        color: rgba(247, 245, 239, 0.8);
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    /* 賣貨便按鈕 */
+    #s15 .dealer-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 12px;
+        padding: 14px 28px;
+
+        border: 1px solid #D8B94F;
+        border-radius: 30px;
+
+        background: linear-gradient(135deg,
+                #D8B94F,
+                #A88724);
+
+        color: #171717;
+        font-size: 14px;
+        font-weight: 800;
+
+        transition: all 0.3s ease;
+    }
+
+    #s15 .dealer-btn:hover {
+        transform: translateY(-3px);
+        background: #F7F5EF;
+        border-color: #F7F5EF;
+        color: #171717;
+        box-shadow: 0 8px 25px rgba(216, 185, 79, 0.2);
+    }
+
+    /* 底部英文 */
+    #s15 .shop-note {
+        display: block;
+        margin-top: 28px;
+        color: rgba(216, 185, 79, 0.55);
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* ========================================
+   RWD - Tablet
+======================================== */
+    @media (max-width: 991px) {
+
+        #s15.dealer-section {
+            padding: 80px 0;
+        }
+
+        #s15 .dealer-shop-visual {
+            padding: 40px;
+        }
+
+    }
+
+    /* ========================================
+   RWD - Mobile
+======================================== */
+    @media (max-width: 576px) {
+
+        #s15.dealer-section {
+            padding: 65px 0;
+        }
+
+        #s15 .dealer-heading {
+            margin-bottom: 30px;
+        }
+
+        #s15 .dealer-heading h2 {
+            font-size: 32px;
+        }
+
+        #s15 .dealer-shop-visual {
+            padding: 30px 22px;
+            border-radius: 14px;
+        }
+
+        #s15 .shop-logo-text {
+            margin-top: 28px;
+        }
+
+        #s15 .shop-logo-text h2 {
+            font-size: 27px;
+            letter-spacing: 2px;
+        }
+
+        #s15 .shop-icon {
+            margin: 25px 0;
+            font-size: 35px;
+        }
+
+        #s15 .shop-content h3 {
+            font-size: 29px;
+        }
+
+        #s15 .shop-content>p {
+            font-size: 14px;
+        }
+
+        #s15 .shop-products {
+            flex-direction: column;
+        }
+
+        #s15 .shop-products>div {
+            width: 100%;
+        }
+
+        #s15 .shop-reminder {
+            padding: 13px;
+        }
+
+        #s15 .dealer-btn {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 13px;
+        }
+
+        #s15 .shop-note {
+            font-size: 9px;
+            letter-spacing: 2px;
+        }
+
+    }

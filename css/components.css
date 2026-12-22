@@ -1,0 +1,17 @@
+/* ========================================
+   A04 共用元件樣式
+   本檔集中管理跨區塊重複使用的 UI 元件。
+======================================== */
+
+/* 品牌按鈕：導覽列、Hero、經銷商與聯絡表單共用 */
+.btn-volterra {
+        background: #C9A227;
+        border-color: #C9A227;
+        color: #151515;
+    }
+
+    .btn-volterra:hover {
+        background: #E6C65A;
+        border-color: #E6C65A;
+        color: #151515;
+    }

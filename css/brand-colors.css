@@ -1,0 +1,16 @@
+/*
+ * 喜哉い能量｜品牌色票
+ * Logo 圖檔保持原始內容；此檔只管理網站介面配色。
+ */
+:root {
+    --brand-black: #171717;
+    --brand-black-soft: #26231D;
+    --brand-gold: #A88724;
+    --brand-gold-light: #D8B94F;
+    --brand-gold-pale: #E8DDB8;
+    --brand-white: #FFFEFA;
+    --brand-warm-white: #F7F5EF;
+    --brand-warm-gray: #EEECE5;
+    --brand-text: #26231D;
+    --brand-muted: #817B70;
+}

@@ -1,0 +1,59 @@
+/*
+ * 喜哉い能量｜A03 全域基礎樣式
+ * 本檔只管理全站基礎設定；品牌色票仍由 brand-colors.css 管理。
+ * 區塊外觀、導覽列及各區塊專屬樣式留在原有樣式檔，後續階段再逐步整理。
+ */
+
+/* 全站設計變數（沿用既有值，避免改變現有視覺） */
+:root {
+    --v-dark: #151515;
+    --v-green: #C9A227;
+    --v-lime: #E6C65A;
+    --v-white: #F7F6F1;
+    --v-gray: #252525;
+
+    --v-radius: 16px;
+    --v-transition: 0.3s ease;
+    --v-section-padding: 100px;
+}
+
+/* 盒模型基礎 */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 文件與全站字體 */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", sans-serif;
+    color: var(--v-gray);
+    background-color: var(--v-white);
+}
+
+/* 錨點區塊避開固定導覽列 */
+section {
+    scroll-margin-top: 75px;
+}
+
+/* 鍵盤操作焦點提示 */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--v-lime);
+    outline-offset: 3px;
+}
+
+/* 保留原本手機版區塊間距變數 */
+@media (max-width: 768px) {
+    :root {
+        --v-section-padding: 65px;
+    }
+}
